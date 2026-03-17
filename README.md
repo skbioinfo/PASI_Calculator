@@ -166,3 +166,4 @@ backbone = efficientnet_b4(weights=EfficientNet_B4_Weights.IMAGENET1K_V1); in_fe
 
 > Fredriksson T, Pettersson U. *Severe psoriasis — oral therapy with a new retinoid.*
 > Dermatologica. 1978;157(4):238-244. (Original PASI formula)
+# PASI_Calculator
